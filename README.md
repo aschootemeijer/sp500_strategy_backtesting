@@ -21,7 +21,7 @@ For the strategy tested in Result highlight (1), we obtain the stocks for which 
 <b>Guidelines for investors:</b> i) after the buy signal triggers, buy within 1-2 months; ii) around 1 year after the buy signal triggers, these stocks are meant to be sold, as they are expected to become less profitable.
 
 <!-- DATA_START -->
-Last automatic update: 2026-12-07 21:59<br>
+Last automatic update: 2026-12-08 09:59<br>
 Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
 <table border="1" class="dataframe">
   <thead>
@@ -37,7 +37,7 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-10-22</td>
       <td>ACN</td>
       <td>Accenture plc</td>
-      <td>🔴 -4.0%</td>
+      <td>🔴 -4.2%</td>
     </tr>
     <tr>
       <td>2026-10-02</td>
@@ -55,7 +55,7 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-07-09</td>
       <td>FTNT</td>
       <td>Fortinet, Inc.</td>
-      <td>🟢 2.7%</td>
+      <td>🟢 2.8%</td>
     </tr>
     <tr>
       <td>2026-06-30</td>
@@ -97,7 +97,7 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-06-08</td>
       <td>HUM</td>
       <td>Humana Inc.</td>
-      <td>🟢 20.4%</td>
+      <td>🟢 20.6%</td>
     </tr>
     <tr>
       <td>2026-06-02</td>
@@ -109,7 +109,7 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-05-29</td>
       <td>HPE</td>
       <td>Hewlett Packard Enterprise Comp</td>
-      <td>🟢 2.5%</td>
+      <td>🟢 2.7%</td>
     </tr>
     <tr>
       <td>2026-05-29</td>
@@ -127,43 +127,43 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-05-11</td>
       <td>COHR</td>
       <td>Coherent Corp.</td>
-      <td>🔴 -37.2%</td>
+      <td>🔴 -37.1%</td>
     </tr>
     <tr>
       <td>2026-05-11</td>
       <td>VRT</td>
       <td>Vertiv Holdings, LLC</td>
-      <td>🔴 -52.4%</td>
+      <td>🔴 -52.5%</td>
     </tr>
     <tr>
       <td>2026-05-08</td>
       <td>GLW</td>
       <td>Corning Incorporated</td>
-      <td>🔴 -42.3%</td>
+      <td>🔴 -42.4%</td>
     </tr>
     <tr>
       <td>2026-05-08</td>
       <td>MU</td>
       <td>Micron Technology, Inc.</td>
-      <td>🔴 -9.1%</td>
+      <td>🔴 -9.2%</td>
     </tr>
     <tr>
       <td>2026-05-06</td>
       <td>DELL</td>
       <td>Dell Technologies Inc.</td>
-      <td>🟢 40.0%</td>
+      <td>🟢 40.4%</td>
     </tr>
     <tr>
       <td>2026-05-06</td>
       <td>AMD</td>
       <td>Advanced Micro Devices, Inc.</td>
-      <td>🟢 1.8%</td>
+      <td>🟢 1.7%</td>
     </tr>
     <tr>
       <td>2026-05-05</td>
       <td>FIX</td>
       <td>Comfort Systems USA, Inc.</td>
-      <td>🔴 -42.1%</td>
+      <td>🔴 -42.0%</td>
     </tr>
     <tr>
       <td>2026-04-24</td>
@@ -187,7 +187,7 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-04-09</td>
       <td>SNDK</td>
       <td>Sandisk Corporation</td>
-      <td>🔴 -14.9%</td>
+      <td>🔴 -14.7%</td>
     </tr>
     <tr>
       <td>2026-04-06</td>
@@ -199,7 +199,7 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
       <td>2026-04-06</td>
       <td>CIEN</td>
       <td>Ciena Corporation</td>
-      <td>🔴 -37.8%</td>
+      <td>🔴 -37.7%</td>
     </tr>
   </tbody>
 </table>
