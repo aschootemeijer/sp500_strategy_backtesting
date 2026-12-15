@@ -18,8 +18,8 @@ import src.plotter as plotter
 
 # SETTINGS
  
-momentum_factor           = 1.40     # factor by which the stock has to increase - twice in a row
-momentum_interval_in_days = 40       # length of each of the two periods in which the stock should increase by the momentum_factor
+momentum_factor           = 1.30     # factor by which the stock has to increase - twice in a row
+momentum_interval_in_days = 20       # length of each of the two periods in which the stock should increase by the momentum_factor
 track_time                = 365      # in days
 years_back                = 1        # we look for buy signals that triggered in the last how many years?
 X00                       = 500      # 400, 500, or 600. What do we investigate? Enter 500 for S&P 500, 400 for S&P400 ('mid caps') and 600 for 'small caps'

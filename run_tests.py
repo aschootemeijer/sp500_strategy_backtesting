@@ -18,18 +18,18 @@ start_time = time.time()
 #np.random.seed( 1 )       # for reproducible results when we draw random control stocks
 
 # Define variables that will be used in the object created by the Backtester class
-years_back                = 10  # we analyse the data of the last how many years?
-track_time                = 365 # in days: for how long do we follow the stock after we 'bought' them?
+years_back                = 10   # we analyse the data of the last how many years?
+track_time                = 730  # in days: for how long do we follow the stock after we 'bought' them?
 strategy                  = 'momentum'      # momentum, declining, early_recovery, or all (random) 
-n_control                 = 2   # number of stocks we 'buy' at the same time as when the 'buy' signal triggers
-control_offset_in_d       = 0     # we can offset the control buying moment
+n_control                 = 5    # number of stocks we 'buy' at the same time as when the 'buy' signal triggers
+control_offset_in_d       = 50   # we can offset the control buying moment
 excluded_years            = [] #[2020,2021, 2025, 2026]  # exclude, e.g., years after market crashes. Because those might not be relevant to the current situation.
-min_hold_in_d             = 20    # stocks 'bought' less than this many days ago are left out (strategy and control): too little data
+min_hold_in_d             = 20   # stocks 'bought' less than this many days ago are left out (strategy and control): too little data
 
 
 # For MOMENTUM strategy:
-momentum_factor           = 1.4
-momentum_interval_in_days = 40 
+momentum_factor           = 1.3
+momentum_interval_in_days = 20 
 # For DECLINING and EARLY_RECOVERY strategy:
 frac_remaining            = 0.2
 # For EARLY_RECOVERY strategy:

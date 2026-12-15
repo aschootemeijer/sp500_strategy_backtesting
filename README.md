@@ -10,10 +10,12 @@ The following strategies can be tested:
 - "Early_recovery": similar to "Decreasing", but the buy signal triggers only after the stock goes up again after a dip
 
 ### Result highlight 1: strategy test 
-<b>Method:</b> Investigated the "Momentum" strategy for a buy signal that triggers if an S&P500 stock has increased by at least 40% for two successive 40 day periods. The stocks are sold a year after the buy signal triggers. For each stock, up to five control stocks were bought with a random offset of +/- 100 days.<br>
-<b>Result:</b> 54.9% yearly increase for the 24 "Momentum" strategy stocks, and 27.3% yearly increase for the 99 control stocks. The control stocks increased more than the typical S&P500 value of ~11% because they were bought at relatively favorable times. A Kolgomorov-Smirnov test yielded a p=99.7% chance that the "Momentum" and control groups were drawn from different probability distributions. Therefore, the good performance of the "Momentum" stocks is statistically significant.
+<b>Method:</b> Investigated the "Momentum" strategy for a buy signal that triggers if an S&P500 stock has increased by at least 30% for two successive 20 day periods. The stocks are sold two years after the buy signal triggers. For each stock, up to five control stocks were bought with a random offset of +/- 50 days.<br>
+<b>Result:</b> 57.3% yearly increase for the 24 "Momentum" strategy stocks, and 17.6% yearly increase for the 99 control stocks. The control stocks increased more than the typical S&P500 value of ~11% because they were bought at relatively favorable times. A Kolgomorov-Smirnov test yielded a p=99.7% chance that the "Momentum" and control groups were drawn from different probability distributions. Therefore, the good performance of the "Momentum" stocks is statistically significant.
 
-<img width="550" height="250" alt="mom_40d_f1p4_dcon100d" src="https://github.com/user-attachments/assets/23071ef3-2d5a-4a4c-9c2d-e1048c9d5339" />
+<!-- <img width="550" height="250" alt="mom_40d_f1p4_dcon100d" src="https://github.com/user-attachments/assets/23071ef3-2d5a-4a4c-9c2d-e1048c9d5339" /> -->
+<img width="550" height="250" alt="Momentum vs. control stocks" src="figs/mom_20d_f1p3_dcon50d.png" />
+
 
 ### Result highlight 2: buying recommendations
 For the strategy tested in Result highlight (1), we obtain the stocks for which a buy signal triggered in data of the last 1 year.
@@ -21,8 +23,8 @@ For the strategy tested in Result highlight (1), we obtain the stocks for which 
 <b>Guidelines for investors:</b> i) after the buy signal triggers, buy within 1-2 months; ii) around 1 year after the buy signal triggers, these stocks are meant to be sold, as they are expected to become less profitable.
 
 <!-- DATA_START -->
-Last automatic update: 2026-12-15 09:59<br>
-Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
+Last automatic update: 2026-12-15 17:47<br>
+Buy signal trigger: at least 30% increase in two successive 20 day periods<br>
 <table border="1" class="dataframe">
   <thead>
     <tr style="text-align: right;">
@@ -34,172 +36,208 @@ Buy signal trigger: at least 40% increase in two successive 40 day periods<br>
   </thead>
   <tbody>
     <tr>
-      <td>2026-10-22</td>
-      <td>ACN</td>
-      <td>Accenture plc</td>
-      <td>🔴 -9.6%</td>
-    </tr>
-    <tr>
-      <td>2026-10-02</td>
-      <td>P</td>
-      <td>Everpure, Inc.</td>
-      <td>🔴 -23.5%</td>
+      <td>2026-12-08</td>
+      <td>CHTR</td>
+      <td>Charter Communications, Inc.</td>
+      <td>🔴 -2.8%</td>
     </tr>
     <tr>
       <td>2026-08-19</td>
-      <td>MRNA</td>
-      <td>Moderna, Inc.</td>
-      <td>🟢 30.3%</td>
+      <td>WDAY</td>
+      <td>Workday, Inc.</td>
+      <td>🔴 -18.5%</td>
     </tr>
     <tr>
-      <td>2026-07-09</td>
-      <td>FTNT</td>
-      <td>Fortinet, Inc.</td>
-      <td>🟢 2.8%</td>
-    </tr>
-    <tr>
-      <td>2026-06-30</td>
-      <td>AMAT</td>
-      <td>Applied Materials, Inc.</td>
-      <td>🔴 -58.8%</td>
-    </tr>
-    <tr>
-      <td>2026-06-30</td>
-      <td>LRCX</td>
-      <td>Lam Research Corporation</td>
-      <td>🔴 -59.6%</td>
+      <td>2026-08-07</td>
+      <td>ZBRA</td>
+      <td>Zebra Technologies Corporation</td>
+      <td>🔴 -19.0%</td>
     </tr>
     <tr>
       <td>2026-06-30</td>
       <td>KLAC</td>
       <td>KLA Corporation</td>
-      <td>🔴 -55.0%</td>
+      <td>🔴 -55.1%</td>
+    </tr>
+    <tr>
+      <td>2026-06-25</td>
+      <td>AMAT</td>
+      <td>Applied Materials, Inc.</td>
+      <td>🔴 -55.8%</td>
     </tr>
     <tr>
       <td>2026-06-23</td>
       <td>MRVL</td>
       <td>Marvell Technology, Inc.</td>
-      <td>🔴 -47.1%</td>
+      <td>🔴 -45.5%</td>
     </tr>
     <tr>
-      <td>2026-06-23</td>
-      <td>FLEX</td>
-      <td>Flex Ltd.</td>
-      <td>🔴 -52.9%</td>
+      <td>2026-06-01</td>
+      <td>ORCL</td>
+      <td>Oracle Corporation</td>
+      <td>🔴 -56.2%</td>
     </tr>
     <tr>
-      <td>2026-06-18</td>
-      <td>PANW</td>
-      <td>Palo Alto Networks, Inc.</td>
-      <td>🟢 49.5%</td>
-    </tr>
-    <tr>
-      <td>2026-06-08</td>
-      <td>HUM</td>
-      <td>Humana Inc.</td>
-      <td>🟢 15.4%</td>
-    </tr>
-    <tr>
-      <td>2026-06-02</td>
-      <td>CRWD</td>
-      <td>CrowdStrike Holdings, Inc.</td>
-      <td>🟢 18.3%</td>
+      <td>2026-05-29</td>
+      <td>NTAP</td>
+      <td>NetApp, Inc.</td>
+      <td>🔴 -2.7%</td>
     </tr>
     <tr>
       <td>2026-05-29</td>
       <td>HPE</td>
       <td>Hewlett Packard Enterprise Comp</td>
-      <td>🔴 -2.8%</td>
+      <td>🟢 0.1%</td>
     </tr>
     <tr>
-      <td>2026-05-29</td>
+      <td>2026-05-27</td>
+      <td>SMCI</td>
+      <td>Super Micro Computer, Inc.</td>
+      <td>🔴 -44.5%</td>
+    </tr>
+    <tr>
+      <td>2026-05-26</td>
+      <td>FTNT</td>
+      <td>Fortinet, Inc.</td>
+      <td>🟢 28.9%</td>
+    </tr>
+    <tr>
+      <td>2026-05-26</td>
+      <td>PANW</td>
+      <td>Palo Alto Networks, Inc.</td>
+      <td>🟢 73.8%</td>
+    </tr>
+    <tr>
+      <td>2026-05-26</td>
+      <td>CRWD</td>
+      <td>CrowdStrike Holdings, Inc.</td>
+      <td>🟢 39.9%</td>
+    </tr>
+    <tr>
+      <td>2026-05-26</td>
+      <td>NXPI</td>
+      <td>NXP Semiconductors N.V.</td>
+      <td>🔴 -25.6%</td>
+    </tr>
+    <tr>
+      <td>2026-05-20</td>
       <td>DDOG</td>
       <td>Datadog, Inc.</td>
-      <td>🔴 -28.8%</td>
+      <td>🔴 -13.1%</td>
     </tr>
     <tr>
-      <td>2026-05-14</td>
-      <td>ON</td>
-      <td>ON Semiconductor Corporation</td>
-      <td>🔴 -48.5%</td>
+      <td>2026-05-12</td>
+      <td>CNC</td>
+      <td>Centene Corporation</td>
+      <td>🔴 -0.7%</td>
+    </tr>
+    <tr>
+      <td>2026-05-12</td>
+      <td>HUM</td>
+      <td>Humana Inc.</td>
+      <td>🟢 39.6%</td>
     </tr>
     <tr>
       <td>2026-05-11</td>
-      <td>COHR</td>
-      <td>Coherent Corp.</td>
-      <td>🔴 -33.6%</td>
-    </tr>
-    <tr>
-      <td>2026-05-11</td>
-      <td>VRT</td>
-      <td>Vertiv Holdings, LLC</td>
-      <td>🔴 -53.6%</td>
+      <td>QCOM</td>
+      <td>QUALCOMM Incorporated</td>
+      <td>🔴 -36.8%</td>
     </tr>
     <tr>
       <td>2026-05-08</td>
-      <td>GLW</td>
-      <td>Corning Incorporated</td>
-      <td>🔴 -46.1%</td>
+      <td>DELL</td>
+      <td>Dell Technologies Inc.</td>
+      <td>🟢 15.6%</td>
     </tr>
     <tr>
       <td>2026-05-08</td>
       <td>MU</td>
       <td>Micron Technology, Inc.</td>
-      <td>🔴 -0.9%</td>
+      <td>🟢 3.0%</td>
     </tr>
     <tr>
-      <td>2026-05-06</td>
-      <td>DELL</td>
-      <td>Dell Technologies Inc.</td>
-      <td>🟢 25.4%</td>
+      <td>2026-05-01</td>
+      <td>ON</td>
+      <td>ON Semiconductor Corporation</td>
+      <td>🔴 -40.6%</td>
     </tr>
     <tr>
-      <td>2026-05-06</td>
+      <td>2026-04-29</td>
+      <td>STX</td>
+      <td>Seagate Technology Holdings PLC</td>
+      <td>🔴 -17.9%</td>
+    </tr>
+    <tr>
+      <td>2026-04-24</td>
       <td>AMD</td>
       <td>Advanced Micro Devices, Inc.</td>
-      <td>🔴 -3.1%</td>
-    </tr>
-    <tr>
-      <td>2026-05-05</td>
-      <td>FIX</td>
-      <td>Comfort Systems USA, Inc.</td>
-      <td>🔴 -44.4%</td>
+      <td>🟢 18.5%</td>
     </tr>
     <tr>
       <td>2026-04-24</td>
       <td>INTC</td>
       <td>Intel Corporation</td>
-      <td>🔴 -37.2%</td>
+      <td>🔴 -36.8%</td>
     </tr>
     <tr>
-      <td>2026-04-22</td>
-      <td>STX</td>
-      <td>Seagate Technology Holdings PLC</td>
-      <td>🔴 -9.2%</td>
-    </tr>
-    <tr>
-      <td>2026-04-22</td>
-      <td>WDC</td>
-      <td>Western Digital Corporation</td>
-      <td>🔴 -18.9%</td>
-    </tr>
-    <tr>
-      <td>2026-04-13</td>
-      <td>LITE</td>
-      <td>Lumentum Holdings Inc.</td>
-      <td>🔴 -34.0%</td>
-    </tr>
-    <tr>
-      <td>2026-04-13</td>
+      <td>2026-04-02</td>
       <td>CIEN</td>
       <td>Ciena Corporation</td>
-      <td>🔴 -47.9%</td>
+      <td>🔴 -43.1%</td>
     </tr>
     <tr>
-      <td>2026-04-13</td>
+      <td>2026-03-30</td>
+      <td>LYB</td>
+      <td>LyondellBasell Industries NV</td>
+      <td>🔴 -41.8%</td>
+    </tr>
+    <tr>
+      <td>2026-03-27</td>
+      <td>APA</td>
+      <td>APA Corporation</td>
+      <td>🔴 -10.8%</td>
+    </tr>
+    <tr>
+      <td>2026-03-04</td>
+      <td>MRNA</td>
+      <td>Moderna, Inc.</td>
+      <td>🟢 283.7%</td>
+    </tr>
+    <tr>
+      <td>2026-02-26</td>
+      <td>GNRC</td>
+      <td>Generac Holdlings Inc.</td>
+      <td>🔴 -10.5%</td>
+    </tr>
+    <tr>
+      <td>2026-02-25</td>
+      <td>TER</td>
+      <td>Teradyne, Inc.</td>
+      <td>🔴 -34.4%</td>
+    </tr>
+    <tr>
+      <td>2026-02-24</td>
+      <td>GLW</td>
+      <td>Corning Incorporated</td>
+      <td>🔴 -33.3%</td>
+    </tr>
+    <tr>
+      <td>2026-02-23</td>
+      <td>TPL</td>
+      <td>Texas Pacific Land Corporation</td>
+      <td>🔴 -48.6%</td>
+    </tr>
+    <tr>
+      <td>2026-02-18</td>
+      <td>WDC</td>
+      <td>Western Digital Corporation</td>
+      <td>🟢 8.8%</td>
+    </tr>
+    <tr>
+      <td>2026-02-12</td>
       <td>SNDK</td>
       <td>Sandisk Corporation</td>
-      <td>🔴 -27.6%</td>
+      <td>🟢 6.3%</td>
     </tr>
   </tbody>
 </table>
