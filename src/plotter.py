@@ -1,8 +1,8 @@
 import matplotlib.pyplot as plt
 
 def plot_price_vs_time( d, dr, ax, ticker ):
-    ax.plot( dr.Date, dr.Close/max(d.Close), alpha=1, lw=1.3, label=ticker)
-    ax.plot( d.Date, d.Close/max(d.Close), alpha=0.29, c='grey', lw=0.8, zorder=-1 )
+    ax.plot( dr.Date, dr.Close/max(d.Close), alpha=0.5, lw=0.8, label=ticker)
+    ax.plot( d.Date, d.Close/max(d.Close), alpha=0.19, c='grey', lw=0.6, zorder=-1 )
 
 s = 12
 def prettify_and_show( ax1,ax2,strategy,strategy_yrly_incr,control_yrly_incr ):
