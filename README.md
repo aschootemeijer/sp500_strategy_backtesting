@@ -258,10 +258,14 @@ The framework is built with a modular, OOP approach following the Separation of 
 - Survivorship Bias Mitigation: Stock tickers are selected that were part of the S&P 500 at the start of the lookback period (using a local file with historical S&P 500 constituents). This prevents the infamous "selection of winners" fallacy. 
 - Statistical Control Groups: Every strategy run is benchmarked against a randomly sampled control group (Monte Carlo style) to distinguish Alpha (outperformance) from Beta (market returns). It is possible to add a random offset in the buying date of the control stock, to make the moment of buying more random.
 
-### Future work
-<!-- - The result presented above contains many stocks for which the buy signal triggered in the post-covid-plunge (stock) recovery period. Would the result hold if the year 2020 is excluded from the analysis?
-- Some stocks have been taken out of the S&P500 over time. One can include these by using the log of changes to the Wikipedia S&P500 website. I expect especially the analysis of "Declining" and "Early_recovery" strategy stocks to benefit from this. -->
-- Thanks to the OOP design of the code, it is straightforward to extend it to systematically explore the variables used for buy signal generation (e.g., for the "Momentum" strategy, these variables are how much the stock price increases and in which time period). All that is needed for this is adding one line with a for loop after the "if __name__ is '__main__':" line (per explored variable). This allows for the optimization of these strategies.
+### Caveats
+- The presented annual return rates are calculated without taking into account taxes and transaction costs, which depend on your country of residence and broker, respectively.
+- These results depend on the market conditions of the backtest period and may be driven by hidden correlations between assets. Past performance does not guarantee future results.
+
+<!-- ### Future work
+- The result presented above contains many stocks for which the buy signal triggered in the post-covid-plunge (stock) recovery period. Would the result hold if the year 2020 is excluded from the analysis?
+- Some stocks have been taken out of the S&P500 over time. One can include these by using the log of changes to the Wikipedia S&P500 website. I expect especially the analysis of "Declining" and "Early_recovery" strategy stocks to benefit from this.
+- Thanks to the OOP design of the code, it is straightforward to extend it to systematically explore the variables used for buy signal generation (e.g., for the "Momentum" strategy, these variables are how much the stock price increases and in which time period). All that is needed for this is adding one line with a for loop after the "if __name__ is '__main__':" line (per explored variable). This allows for the optimization of these strategies.-->
 
 ### Getting started
 - Clone the repository and install the dependencies: `pip install pandas numpy scipy matplotlib yfinance requests lxml`
