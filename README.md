@@ -10,8 +10,8 @@ The following strategies can be tested:
 - "Early_recovery": similar to "Decreasing", but the buy signal triggers only after the stock goes up again after a dip
 
 ### Result highlight 1: strategy test 
-<b>Method:</b> Investigated the "Momentum" strategy for a buy signal that triggers if an S&P500 stock has increased by at least 30% for two successive 20 day periods. The stocks are sold two years after the buy signal triggers. For each stock, up to five control stocks were bought with a random offset of +/- 50 days.<br>
-<b>Result:</b> 57.3% yearly increase for the 61 "Momentum" strategy stocks, and 17.6% yearly increase for the 244 control stocks. The control stocks increased more than the typical S&P500 value of ~11% because they were bought at relatively favorable times. A Kolgomorov-Smirnov test yielded a p=99.7% chance that the "Momentum" and control groups were drawn from different probability distributions. Therefore, the good performance of the "Momentum" stocks is statistically significant.
+<b>Method:</b> Investigated the "Momentum" strategy for a buy signal that triggers if an S&P500 stock has increased by at least 30% for two successive 20 day periods. The stocks are sold two years after the buy signal triggers. For each stock, up to five control stocks were bought with a random offset of up to +/- 50 days.<br>
+<b>Result:</b> 33.5% yearly increase for the 69 "Momentum" strategy stocks, and 14.1% yearly increase for the 322 control stocks. The control stocks increased more than the typical S&P500 value of ~11% because they were bought at relatively favorable times. A Kolgomorov-Smirnov test yielded a p=99.95% chance that the "Momentum" and control groups were drawn from different probability distributions. This indicates that the good performance of the "Momentum" stocks is statistically significant.
 
 <!-- <img width="550" height="250" alt="mom_40d_f1p4_dcon100d" src="https://github.com/user-attachments/assets/23071ef3-2d5a-4a4c-9c2d-e1048c9d5339" /> -->
 <img width="550" height="250" alt="Momentum vs. control stocks" src="figs/mom_20d_f1p3_dcon50d.png" />
@@ -20,7 +20,7 @@ The following strategies can be tested:
 ### Result highlight 2: buying recommendations
 For the strategy tested in Result highlight (1), we obtain the stocks for which a buy signal triggered in data of the last 1 year.
 <b>2026-11-09:</b> Up to this week, the positives easily outweighed the negatives in this list. The spectacular early november tech sell-off changed that. The stocks in this list may be at an attractive price now..<br> 
-<b>Guidelines for investors:</b> i) after the buy signal triggers, buy within 1-2 months; ii) around 1 year after the buy signal triggers, these stocks are meant to be sold, as they are expected to become less profitable.
+<b>Guidelines for investors:</b> i) after the buy signal triggers, buy within a few months; ii) around 2 years after the buy signal triggers, these stocks are meant to be sold, as tests have shown that they become less profitable after that.
 
 <!-- DATA_START -->
 Last automatic update: 2026-12-17 10:00<br>
