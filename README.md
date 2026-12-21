@@ -23,7 +23,7 @@ For the strategy tested in Result highlight (1), we obtain the stocks for which 
 <b>Guidelines for investors:</b> i) after the buy signal triggers, buy within a few months; ii) around 2 years after the buy signal triggers, these stocks are meant to be sold, as tests have shown that they become less profitable after that.
 
 <!-- DATA_START -->
-Last automatic update: 2026-12-18 10:08<br>
+Last automatic update: 2026-12-21 11:36<br>
 Buy signal trigger: at least 30% increase in two successive 20 day periods<br>
 <table border="1" class="dataframe">
   <thead>
@@ -39,205 +39,205 @@ Buy signal trigger: at least 30% increase in two successive 20 day periods<br>
       <td>2026-12-08</td>
       <td>CHTR</td>
       <td>Charter Communications, Inc.</td>
-      <td>🔴 -2.9%</td>
+      <td>🟢 3.1%</td>
     </tr>
     <tr>
       <td>2026-08-19</td>
       <td>WDAY</td>
       <td>Workday, Inc.</td>
-      <td>🔴 -18.1%</td>
+      <td>🔴 -17.3%</td>
     </tr>
     <tr>
       <td>2026-08-07</td>
       <td>ZBRA</td>
       <td>Zebra Technologies Corporation</td>
-      <td>🔴 -14.2%</td>
+      <td>🔴 -12.7%</td>
     </tr>
     <tr>
       <td>2026-06-30</td>
       <td>KLAC</td>
       <td>KLA Corporation</td>
-      <td>🔴 -49.7%</td>
+      <td>🔴 -49.2%</td>
     </tr>
     <tr>
       <td>2026-06-25</td>
       <td>AMAT</td>
       <td>Applied Materials, Inc.</td>
-      <td>🔴 -51.0%</td>
+      <td>🔴 -50.7%</td>
     </tr>
     <tr>
       <td>2026-06-23</td>
       <td>MRVL</td>
       <td>Marvell Technology, Inc.</td>
-      <td>🔴 -36.6%</td>
+      <td>🔴 -37.2%</td>
     </tr>
     <tr>
       <td>2026-06-01</td>
       <td>ORCL</td>
       <td>Oracle Corporation</td>
-      <td>🔴 -51.3%</td>
+      <td>🔴 -51.1%</td>
     </tr>
     <tr>
       <td>2026-05-29</td>
       <td>NTAP</td>
       <td>NetApp, Inc.</td>
-      <td>🟢 10.0%</td>
+      <td>🟢 14.2%</td>
     </tr>
     <tr>
       <td>2026-05-29</td>
       <td>HPE</td>
       <td>Hewlett Packard Enterprise Comp</td>
-      <td>🟢 10.5%</td>
+      <td>🟢 13.3%</td>
     </tr>
     <tr>
       <td>2026-05-27</td>
       <td>SMCI</td>
       <td>Super Micro Computer, Inc.</td>
-      <td>🔴 -33.4%</td>
-    </tr>
-    <tr>
-      <td>2026-05-26</td>
-      <td>FTNT</td>
-      <td>Fortinet, Inc.</td>
-      <td>🟢 34.0%</td>
-    </tr>
-    <tr>
-      <td>2026-05-26</td>
-      <td>PANW</td>
-      <td>Palo Alto Networks, Inc.</td>
-      <td>🟢 81.5%</td>
+      <td>🔴 -31.8%</td>
     </tr>
     <tr>
       <td>2026-05-26</td>
       <td>CRWD</td>
       <td>CrowdStrike Holdings, Inc.</td>
-      <td>🟢 43.6%</td>
+      <td>🟢 52.0%</td>
+    </tr>
+    <tr>
+      <td>2026-05-26</td>
+      <td>FTNT</td>
+      <td>Fortinet, Inc.</td>
+      <td>🟢 41.7%</td>
     </tr>
     <tr>
       <td>2026-05-26</td>
       <td>NXPI</td>
       <td>NXP Semiconductors N.V.</td>
-      <td>🔴 -17.0%</td>
+      <td>🔴 -16.8%</td>
+    </tr>
+    <tr>
+      <td>2026-05-26</td>
+      <td>PANW</td>
+      <td>Palo Alto Networks, Inc.</td>
+      <td>🟢 89.9%</td>
     </tr>
     <tr>
       <td>2026-05-20</td>
       <td>DDOG</td>
       <td>Datadog, Inc.</td>
-      <td>🔴 -5.2%</td>
+      <td>🔴 -4.3%</td>
     </tr>
     <tr>
       <td>2026-05-12</td>
       <td>CNC</td>
       <td>Centene Corporation</td>
-      <td>🟢 4.9%</td>
+      <td>🟢 5.1%</td>
     </tr>
     <tr>
       <td>2026-05-12</td>
       <td>HUM</td>
       <td>Humana Inc.</td>
-      <td>🟢 45.9%</td>
+      <td>🟢 46.8%</td>
     </tr>
     <tr>
       <td>2026-05-11</td>
       <td>QCOM</td>
       <td>QUALCOMM Incorporated</td>
-      <td>🔴 -28.2%</td>
+      <td>🔴 -27.9%</td>
     </tr>
     <tr>
       <td>2026-05-08</td>
       <td>DELL</td>
       <td>Dell Technologies Inc.</td>
-      <td>🟢 34.7%</td>
+      <td>🟢 36.4%</td>
     </tr>
     <tr>
       <td>2026-05-08</td>
       <td>MU</td>
       <td>Micron Technology, Inc.</td>
-      <td>🟢 15.2%</td>
+      <td>🟢 8.0%</td>
+    </tr>
+    <tr>
+      <td>2026-05-04</td>
+      <td>WDC</td>
+      <td>Western Digital Corporation</td>
+      <td>🔴 -17.4%</td>
     </tr>
     <tr>
       <td>2026-05-01</td>
       <td>ON</td>
       <td>ON Semiconductor Corporation</td>
-      <td>🔴 -31.3%</td>
+      <td>🔴 -30.3%</td>
     </tr>
     <tr>
       <td>2026-04-29</td>
       <td>STX</td>
       <td>Seagate Technology Holdings PLC</td>
-      <td>🔴 -1.8%</td>
+      <td>🔴 -4.5%</td>
     </tr>
     <tr>
       <td>2026-04-24</td>
       <td>AMD</td>
       <td>Advanced Micro Devices, Inc.</td>
-      <td>🟢 45.8%</td>
+      <td>🟢 47.4%</td>
     </tr>
     <tr>
       <td>2026-04-24</td>
       <td>INTC</td>
       <td>Intel Corporation</td>
-      <td>🔴 -29.0%</td>
+      <td>🔴 -28.8%</td>
     </tr>
     <tr>
       <td>2026-04-02</td>
       <td>CIEN</td>
       <td>Ciena Corporation</td>
-      <td>🔴 -33.5%</td>
+      <td>🔴 -34.5%</td>
     </tr>
     <tr>
       <td>2026-03-30</td>
       <td>LYB</td>
       <td>LyondellBasell Industries NV</td>
-      <td>🔴 -41.7%</td>
+      <td>🔴 -41.1%</td>
     </tr>
     <tr>
       <td>2026-03-27</td>
       <td>APA</td>
       <td>APA Corporation</td>
-      <td>🔴 -10.2%</td>
+      <td>🔴 -7.5%</td>
     </tr>
     <tr>
       <td>2026-03-04</td>
       <td>MRNA</td>
       <td>Moderna, Inc.</td>
-      <td>🟢 318.8%</td>
+      <td>🟢 316.5%</td>
     </tr>
     <tr>
       <td>2026-02-26</td>
       <td>GNRC</td>
       <td>Generac Holdlings Inc.</td>
-      <td>🔴 -2.9%</td>
+      <td>🔴 -0.7%</td>
     </tr>
     <tr>
       <td>2026-02-25</td>
       <td>TER</td>
       <td>Teradyne, Inc.</td>
-      <td>🔴 -25.5%</td>
+      <td>🔴 -28.3%</td>
     </tr>
     <tr>
       <td>2026-02-24</td>
       <td>GLW</td>
       <td>Corning Incorporated</td>
-      <td>🔴 -25.6%</td>
+      <td>🔴 -25.8%</td>
+    </tr>
+    <tr>
+      <td>2026-02-23</td>
+      <td>SNDK</td>
+      <td>Sandisk Corporation</td>
+      <td>🟢 10.8%</td>
     </tr>
     <tr>
       <td>2026-02-23</td>
       <td>TPL</td>
       <td>Texas Pacific Land Corporation</td>
-      <td>🔴 -45.0%</td>
-    </tr>
-    <tr>
-      <td>2026-02-18</td>
-      <td>SNDK</td>
-      <td>Sandisk Corporation</td>
-      <td>🟢 28.6%</td>
-    </tr>
-    <tr>
-      <td>2026-02-18</td>
-      <td>WDC</td>
-      <td>Western Digital Corporation</td>
-      <td>🟢 28.4%</td>
+      <td>🔴 -45.4%</td>
     </tr>
   </tbody>
 </table>
